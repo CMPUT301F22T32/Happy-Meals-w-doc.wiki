@@ -9,7 +9,7 @@ Team Members
 | | bfiogbe | bafiogbe |
 
 Agendas
-* [October 10, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals.wiki.git)
+* [October 6, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals.wiki.git)
 * [October 11, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals.wiki.git)
 
 Meeting Minutes
