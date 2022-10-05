@@ -1,7 +1,7 @@
 Welcome to the Happy-Meals wiki!
 
 Team Members
-| Name | CCID | GitHub |
+| Name | CCID | Git User Name |
 | --- | --- | --- |
 | | jeastgaa | jeastgaard | 
 | Kaitlyn Stark | kstark | kstark1 |
