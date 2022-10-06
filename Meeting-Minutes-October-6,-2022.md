@@ -1,8 +1,8 @@
-Present Team Members:
-* 
+### Present Team Members: <br/>
+* Kaitlyn
 *
 *
 *
 
-Key Take-aways
+### Key Take-aways
 
