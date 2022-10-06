@@ -3,7 +3,7 @@ Welcome to the Happy-Meals wiki!
 Team Members
 | Name | CCID | Git User Name |
 | --- | --- | --- |
-| | jeastgaa | jeastgaard | 
+| Joshua Eastgaard | jeastgaa | jeastgaard | 
 | Kaitlyn Stark | kstark | kstark1 |
 | | sruduke | sruduke |
 | | bfiogbe | bafiogbe |
